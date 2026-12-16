@@ -7,7 +7,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.palantir.javapoet:javapoet:0.23.0")
+    implementation("com.palantir.javapoet:javapoet:0.24.0")
 }
 
 gradlePlugin {
